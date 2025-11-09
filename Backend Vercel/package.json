@@ -1,0 +1,12 @@
+{
+  "name": "calculadora-premium-api",
+  "version": "1.0.0",
+  "description": "API de pagamentos para Calculadora Premium",
+  "main": "index.js",
+  "dependencies": {
+    "stripe": "^14.0.0"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
